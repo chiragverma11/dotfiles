@@ -279,7 +279,7 @@
       "noBackground": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 8,
+      "widgetPadding": 7,
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -420,7 +420,7 @@
       "noBackground": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
-      "widgetPadding": 8,
+      "widgetPadding": 7,
       "gothCornersEnabled": false,
       "gothCornerRadiusOverride": false,
       "gothCornerRadiusValue": 12,
@@ -457,7 +457,9 @@
       "clickActionFollowMouse": false,
       "useOverlayLayer": false,
       "island": false,
-      "dot": true
+      "dot": true,
+      "islandCompactThickness": 34,
+      "islandSatelliteGap": 8
     }
   ],
   "desktopWidgetInstances": [
@@ -530,11 +532,12 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 34,
-      "spacing": 8,
-      "itemSpacing": 4,
+      "spacing": 6,
+      "itemSpacing": 6,
       "margin": 4,
       "bottomGap": 0,
       "transparency": 0.2,
@@ -827,5 +830,6 @@
   "greeterPamExternallyManaged": false,
   "osdWorkspaceEnabled": false,
   "textRenderType": 0,
-  "terminalPalette": "default"
+  "terminalPalette": "default",
+  "density": "compact"
 }
