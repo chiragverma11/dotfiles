@@ -1,0 +1,21 @@
+{
+  "base": "dark",
+  "colors": {
+    "window": "{{colors.background.dark.hex}}",
+    "panel": "{{colors.surface_container_low.dark.hex}}",
+    "surface": "{{colors.surface_container.dark.hex}}",
+    "surface_hover": "{{colors.surface_container_high.dark.hex}}",
+    "surface_active": "{{colors.secondary_container.dark.hex}}",
+    "outline": "{{colors.outline_variant.dark.hex}}",
+    "text": "{{colors.on_surface.dark.hex}}",
+    "secondary": "{{colors.on_surface_variant.dark.hex}}",
+    "dim": "{{colors.outline.dark.hex}}",
+    "accent": "{{colors.primary.dark.hex}}",
+    "accent_hover": "{{colors.primary_fixed.dark.hex}}",
+    "on_accent": "{{colors.on_primary.dark.hex}}",
+    "danger": "{{colors.error.dark.hex}}",
+    "warning": "#FF9800",
+    "shadow": "#0000008c",
+    "tint": "{{colors.primary.dark.hex}}12"
+  }
+}

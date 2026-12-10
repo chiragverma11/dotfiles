@@ -1,0 +1,37 @@
+[config]
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Spotifast – Dux Shell palettes
+#
+# Two palettes (dark + light) in Spotifast's custom-theme format. Each is
+# rendered twice: once into the Flatpak config dir and once into the native
+# XDG config dir, so whichever build is installed picks the theme up.
+#
+# Dark values always use the `.dark` matugen variant and light ones the
+# `.light` variant, so both files stay correct no matter which desktop mode
+# is active when matugen runs.
+#
+# Spotifast watches its themes folder on Linux and reloads by itself; with
+# the app stopped, the files are simply used at its next start. Manual
+# refresh: flatpak run rocks.spotifast.Spotifast reload-themes
+#            (or `spotifast reload-themes` for the native build)
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Flatpak: ~/.var/app/rocks.spotifast.Spotifast/config/spotifast/themes/
+[templates.spotifast-dark-flatpak]
+input_path  = '/home/chirag/.config/matugen/templates/spotifast-dark.json'
+output_path = '/home/chirag/.var/app/rocks.spotifast.Spotifast/config/spotifast/themes/Dux Shell.json'
+
+[templates.spotifast-light-flatpak]
+input_path  = '/home/chirag/.config/matugen/templates/spotifast-light.json'
+output_path = '/home/chirag/.var/app/rocks.spotifast.Spotifast/config/spotifast/themes/Dux Shell Light.json'
+
+# Native: $XDG_CONFIG_HOME/spotifast/themes/ (same absolute path result here:
+# XDG_CONFIG_HOME is /home/chirag/.config)
+[templates.spotifast-dark-native]
+input_path  = '/home/chirag/.config/matugen/templates/spotifast-dark.json'
+output_path = '/home/chirag/.config/spotifast/themes/Dux Shell.json'
+
+[templates.spotifast-light-native]
+input_path  = '/home/chirag/.config/matugen/templates/spotifast-light.json'
+output_path = '/home/chirag/.config/spotifast/themes/Dux Shell Light.json'
