@@ -11,14 +11,18 @@ binds {
     Mod+Alt+I hotkey-overlay-title="Idle Inhibit: Toggle" { spawn "dms" "ipc" "call" "inhibit" "toggle"; }
     Mod+Alt+L hotkey-overlay-title="Lock Screen" { spawn "dms" "ipc" "call" "lock" "lock"; }
     Mod+Alt+N hotkey-overlay-title="Night Mode: Toggle" { spawn "dms" "ipc" "call" "night" "toggle"; }
+    Mod+Alt+Q hotkey-overlay-title="QuickCapture Menu" { spawn "dms" "ipc" "call" "quickCapture" "toggle"; }
     Mod+Alt+Slash hotkey-overlay-title="Keybinds Cheatsheet: Open" { spawn "dms" "ipc" "call" "keybinds" "open" "niri"; }
     Mod+Alt+space hotkey-overlay-title="Spotlight Bar" { spawn "dms" "ipc" "call" "spotlight-bar" "toggle"; }
     Mod+Comma hotkey-overlay-title="Settings" { spawn "dms" "ipc" "call" "settings" "focusOrToggle"; }
+    Mod+Ctrl+S hotkey-overlay-title="Scratchpad: Restore Window" { spawn "dms" "ipc" "call" "scratchpad" "restore"; }
     Mod+F6 allow-when-locked=true { spawn "dms" "ipc" "call" "brightness" "decrement" "5" ""; }
     Mod+F7 allow-when-locked=true { spawn "dms" "ipc" "call" "brightness" "increment" "5" ""; }
     Mod+M hotkey-overlay-title="Task Manager" { spawn "dms" "ipc" "call" "processlist" "focusOrToggle"; }
     Mod+N hotkey-overlay-title="Notification Center" { spawn "dms" "ipc" "call" "notifications" "toggle"; }
+    Mod+S hotkey-overlay-title="Scratchpad" { spawn "dms" "ipc" "call" "scratchpad" "toggle" ""; }
     Mod+Shift+N hotkey-overlay-title="Notepad" { spawn "dms" "ipc" "call" "notepad" "toggle"; }
+    Mod+Shift+S hotkey-overlay-title="Scratchpad: Move Window" { spawn "dms" "ipc" "call" "scratchpad" "move" ""; }
     Mod+Shift+W hotkey-overlay-title="Create window rule" { spawn "dms" "ipc" "call" "window-rules" "toggle"; }
     Mod+Space hotkey-overlay-title="Application Launcher" { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
     Mod+V hotkey-overlay-title="Clipboard Manager" { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
@@ -132,14 +136,11 @@ binds {
     Mod+WheelScrollRight { focus-column-right; }
     Mod+Shift+P { power-off-monitors; }
     Mod+Shift+E { quit; }
+    Mod+Alt+F9 hotkey-overlay-title="Dictation: Voxtype Toggle" { spawn "sh" "-c" "voxtype record toggle"; }
+    Mod+Alt+S repeat=false hotkey-overlay-title="Spotify Player" { spawn "kitten" "quick-access-terminal" "--instance-group" "spotify" "--detach" "/home/chirag/.local/bin/spotify_player"; }
     Mod+Alt+V hotkey-overlay-title="Open Volume Control" { spawn "pavucontrol"; }
     Mod+B hotkey-overlay-title="Open Browser" { spawn "google-chrome"; }
     Mod+E hotkey-overlay-title="Open File Manager" { spawn "nautilus"; }
-    Mod+Shift+S repeat=false hotkey-overlay-title="Spotify Player" {
-        spawn "kitten" "quick-access-terminal" \
-            "--instance-group" "spotify" \
-            "--detach" "/home/chirag/.local/bin/spotify_player";
-    }
     Mod+T hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
     XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.05-"; }
     XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.05+"; }
