@@ -125,7 +125,33 @@
   ],
   "scrollTitleEnabled": false,
   "audioVisualizerEnabled": false,
-  "appIdSubstitutions": [],
+  "appIdSubstitutions": [
+    {
+      "pattern": "Spotify",
+      "replacement": "spotify",
+      "type": "exact"
+    },
+    {
+      "pattern": "beepertexts",
+      "replacement": "beeper",
+      "type": "exact"
+    },
+    {
+      "pattern": "home assistant desktop",
+      "replacement": "homeassistant-desktop",
+      "type": "exact"
+    },
+    {
+      "pattern": "com.transmissionbt.transmission",
+      "replacement": "transmission-gtk",
+      "type": "contains"
+    },
+    {
+      "pattern": "^steam_app_(\\d+)$",
+      "replacement": "steam_icon_$1",
+      "type": "regex"
+    }
+  ],
   "spotlightSectionViewModes": {
     "apps": "grid"
   },
@@ -217,7 +243,8 @@
           "mediaStyle": "controls",
           "mediaSize": 1,
           "mediaShowLyrics": false,
-          "mediaShowCoverArt": true
+          "mediaShowCoverArt": true,
+          "mediaSmoothLyrics": true
         },
         {
           "id": "clock",
@@ -831,5 +858,8 @@
   "osdWorkspaceEnabled": false,
   "textRenderType": 0,
   "terminalPalette": "default",
-  "density": "compact"
+  "density": "compact",
+  "lockScreenShowPowerActions": true,
+  "wellbeingAppLimits": {},
+  "controlCenterColumns": 8
 }
