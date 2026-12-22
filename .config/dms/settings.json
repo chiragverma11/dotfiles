@@ -232,7 +232,7 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": false
+          "focusedWindowShowAppName": true
         }
       ],
       "centerWidgets": [
@@ -270,16 +270,30 @@
           "enabled": true
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true,
-          "showSwap": false,
-          "showInGb": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "notificationButton",
@@ -374,7 +388,7 @@
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowCompactMode": false
+          "focusedWindowShowAppName": true
         }
       ],
       "centerWidgets": [
@@ -411,16 +425,30 @@
           "enabled": true
         },
         {
-          "id": "cpuUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "minimumWidth": true,
-          "showSwap": false,
-          "showInGb": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "notificationButton",
@@ -544,9 +572,8 @@
       "allowWithoutTrigger": true
     }
   },
-  "configVersion": 42,
+  "configVersion": 52,
   "radiusStrength": 50,
-  "animationDuration": 200,
   "blurBorderEnabled": true,
   "dockConfigs": [
     {
@@ -566,6 +593,7 @@
       "spacing": 6,
       "itemSpacing": 6,
       "margin": 4,
+      "notch": false,
       "bottomGap": 0,
       "transparency": 0.2,
       "followInterfaceStyle": false,
@@ -573,10 +601,12 @@
       "smartAutoHide": true,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": true,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -861,5 +891,6 @@
   "density": "compact",
   "lockScreenShowPowerActions": true,
   "wellbeingAppLimits": {},
-  "controlCenterColumns": 8
+  "controlCenterColumns": 8,
+  "motionDuration": 0
 }
